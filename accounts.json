@@ -1,0 +1,38 @@
+{
+    "10001": {
+        "name": "Nihaj",
+        "pin": "1234",
+        "balance": 40000.0,
+        "daily_withdrawn": 0.0,
+        "last_withdraw_date": "2026-12-12",
+        "history": [
+            "2026-09-18 23:33:58 | Transfer Sent | To: 10002 (Manas) | Rs. 10,000.00 | Balance: Rs. 40,000.00"
+        ]
+    },
+    "10002": {
+        "name": "Manas",
+        "pin": "5678",
+        "balance": 40000.0,
+        "daily_withdrawn": 0.0,
+        "last_withdraw_date": "",
+        "history": [
+            "2026-09-18 23:33:58 | Transfer Received | From: 10001 (Nihaj) | Rs. 10,000.00 | Balance: Rs. 40,000.00"
+        ]
+    },
+    "10003": {
+        "name": "Sobanujan",
+        "pin": "2004",
+        "balance": 100000.0,
+        "daily_withdrawn": 0.0,
+        "last_withdraw_date": "",
+        "history": []
+    },
+    "10004": {
+        "name": "A.Isham",
+        "pin": "2008",
+        "balance": 15000.0,
+        "daily_withdrawn": 0.0,
+        "last_withdraw_date": "",
+        "history": []
+    }
+}
